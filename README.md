@@ -124,5 +124,4 @@ Managing navigation within a React application
 
 **Author**
 Andrea Narcis
-Andrea Nacis
-B.Tech – Computer Science
+
